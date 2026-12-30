@@ -77,9 +77,9 @@ p { margin: 0 0 0.8em; }
 
 .initial {
   float: left;
-  padding: 4px 2px 0 0;
-  font-size: 3.68em;
-  line-height: 0.745;
+  padding: 0.03em 2px 0 0;
+  font-size: 3.31em;                  /* stands on the second line */
+  line-height: 0.82;
   color: var(--accent);
 }
 .opening {
